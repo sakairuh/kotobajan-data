@@ -12,7 +12,7 @@ This data includes material from the JMdict dictionary files. These files are th
 [Electronic Dictionary Research and Development Group](https://www.edrdg.org/), and are used in conformance
 with the Group's [licence](https://www.edrdg.org/edrdg/licence.html).
 
-- 元にした JMdict の版 / JMdict version: 2026-10-30
+- 元にした JMdict の版 / JMdict version: 2026-12-01
 
 ## 加えた変更 / Changes
 
@@ -36,16 +36,16 @@ Licensed under CC BY-SA 4.0. Credit both JMdict (EDRDG) and this data, and share
 
 | ファイル | 内容 | 件数 |
 | --- | --- | --- |
-| `words.json` | 遊びで単語になる読みの一覧と、元にした JMdict の版 | 5,384語 |
-| `categories.json` | カテゴリの一覧（大分類・小分類）と、語ごとの小分類（1語に3つまで） | 1,566語・38小分類 |
-| `spellings.json` | 語ごとの表記（漢字・カタカナ。札に出す順）と、カテゴリごとに先に出す表記 | 5,360語 |
-| `familiarity.json` | 語ごとの身近さの段（1 が最も身近、3 まで） | 5,384語 |
+| `words.json` | 遊びで単語になる読みの一覧と、元にした JMdict の版 | 5,390語 |
+| `categories.json` | カテゴリの一覧（大分類・小分類）と、語ごとの小分類（1語に3つまで） | 1,571語・38小分類 |
+| `spellings.json` | 語ごとの表記（漢字・カタカナ。札に出す順）と、カテゴリごとに先に出す表記 | 5,366語 |
+| `familiarity.json` | 語ごとの身近さの段（1 が最も身近、3 まで） | 5,390語 |
 | `puzzles.json` | 並べ替えパズルの問題集。元の5語と、身近な語でできた答え（先頭は5語がすべて同じ小分類になる答え） | 100問 |
 
 ### words.json
 
 ```json
-{"jmdict_created": "2026-10-30", "words": ["あい", "あいご", "…"]}
+{"jmdict_created": "2026-12-01", "words": ["あい", "あいご", "…"]}
 ```
 
 ### categories.json
@@ -81,7 +81,7 @@ Rearrange the tiles of five words into five different words. `answers` lists sol
 The first one uses five words from the subcategory `category`.
 
 ```json
-{"jmdict_created": "2026-10-30", "puzzles": [{"words": ["あゆ", "かぶき", "しゃつ", "ひばり", "らじお"], "answers": [["ゆば", "あぶら", "かつお", "しゃり", "ひじき"]], "category": "食材"}]}
+{"jmdict_created": "2026-12-01", "puzzles": [{"words": ["あゆ", "かぶき", "しゃつ", "ひばり", "らじお"], "answers": [["ゆば", "あぶら", "かつお", "しゃり", "ひじき"]], "category": "食材"}]}
 ```
 
 ## 単語の報告 / Reports
