@@ -95,13 +95,14 @@ You can look up a word and its categories on the [Kotoba-jan dictionary search](
 
 ## スペシャルサンクス / Special thanks
 
-単語の報告を採用した方々です（報告のときに名前を書いてくれた方だけを載せています）。ゲームの「このアプリについて」にも載せています。
-報告の「スペシャルサンクスに載せる名前」の欄に名前を書くと、採用したときにここに載ります。
+単語の報告を採用した方々です。ありがとうございます。報告が採用されると、GitHub の名前でこことゲームの「このアプリについて」に載ります。
 
-People whose word reports we adopted (only those who gave a name). They are also listed in the game's About screen.
-Fill in "Name for Special Thanks" when you report, and your name will appear here once your report is adopted.
+People whose word reports we adopted. Thank you! Once your report is adopted, your GitHub name appears here and in the game's About screen.
 
-（まだいません。最初の一人をお待ちしています / No one yet. Be the first!）
+- [motog850-prog](https://github.com/motog850-prog)（1件 / 1 adopted）
+- [ytg95tpy5h-svg](https://github.com/ytg95tpy5h-svg)（3件 / 3 adopted）
+- [s2ychdbpvm-afk](https://github.com/s2ychdbpvm-afk)（1件 / 1 adopted）
+- [4cntsrpn59-netizen](https://github.com/4cntsrpn59-netizen)（4件 / 4 adopted）
 
 ## 更新 / Updates
 
