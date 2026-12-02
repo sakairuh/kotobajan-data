@@ -2,12 +2,16 @@ name: 単語の報告 / Word report
 description: 足りない単語・カテゴリの誤り・不適切な語などを知らせる / Report a missing word, a wrong category, or an inappropriate word
 labels: [word-report]
 body:
-  # 報告の前に、今の辞書にあるか・どの分類かを確かめられるよう、辞書を引くページへ案内する（この欄は issue の本文には入らない）
+  # 報告の前に、今の辞書にあるか・どの分類かを確かめられるよう、辞書を引くページへ案内する。採用したらスペシャルサンクスに載ることも書く
+  # （docs/dictionary.md「スペシャルサンクス」。この欄は issue の本文には入らない）
   - type: markdown
     attributes:
       value: |
         報告の前に、[ことば雀の辞書を引く](https://sakairuh.github.io/kotobajan/jisho/)で、その語が今の辞書にあるか・どの分類に入っているかを確かめられます。
         You can check whether a word is in the current dictionary, and its categories, on the [Kotoba-jan dictionary search](https://sakairuh.github.io/kotobajan/jisho/).
+
+        報告を採用したら、ゲームの「このアプリについて」とこのリポジトリの README のスペシャルサンクスに名前を載せます。載せる名前は下の欄に書けます（空欄なら GitHub の名前）。
+        If we adopt your report, your name goes on the Special Thanks in the game's About screen and in this README. You can choose the name below (if blank, we use your GitHub name).
   # アプリから内容を入れて開けるよう、選択式ではなく文字の欄にしている（URL で事前入力できるのは文字の欄だけ）
   - type: input
     id: kind
@@ -29,3 +33,10 @@ body:
     attributes:
       label: 内容 / Details
       description: どう直すとよいか、理由など / What should change and why
+  # スペシャルサンクス（docs/dictionary.md「スペシャルサンクス」）。tools/dictionary/thanks.py がこの欄を読む。空なら GitHub の名前で載せる
+  - type: input
+    id: credit
+    attributes:
+      label: スペシャルサンクスに載せる名前（任意） / Name for Special Thanks (optional)
+      description: 空欄なら GitHub の名前で載せます / If blank, we use your GitHub name
+      placeholder: ことば好き
