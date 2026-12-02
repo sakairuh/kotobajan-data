@@ -93,6 +93,16 @@ The first one uses five words from the subcategory `category`.
 Found a missing word, a wrong category, or a word that should not count? Please open an [issue](https://github.com/sakairuh/kotobajan-data/issues/new/choose).
 You can look up a word and its categories on the [Kotoba-jan dictionary search](https://sakairuh.github.io/kotobajan/jisho/).
 
+## スペシャルサンクス / Special thanks
+
+単語の報告を採用した方々です（報告のときに名前を書いてくれた方だけを載せています）。ゲームの「このアプリについて」にも載せています。
+報告の「スペシャルサンクスに載せる名前」の欄に名前を書くと、採用したときにここに載ります。
+
+People whose word reports we adopted (only those who gave a name). They are also listed in the game's About screen.
+Fill in "Name for Special Thanks" when you report, and your name will appear here once your report is adopted.
+
+（まだいません。最初の一人をお待ちしています / No one yet. Be the first!）
+
 ## 更新 / Updates
 
 JMdict の新しい版に合わせて、少なくとも3か月に1回更新します。

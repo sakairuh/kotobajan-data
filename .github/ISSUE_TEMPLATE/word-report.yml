@@ -29,3 +29,10 @@ body:
     attributes:
       label: 内容 / Details
       description: どう直すとよいか、理由など / What should change and why
+  # スペシャルサンクス（docs/dictionary.md「スペシャルサンクス」）。名前を書いた人だけを載せる。tools/dictionary/thanks.py がこの欄を読む
+  - type: input
+    id: credit
+    attributes:
+      label: スペシャルサンクスに載せる名前（任意） / Name for Special Thanks (optional)
+      description: 報告を採用したら、アプリの「このアプリについて」とこのリポジトリの README のスペシャルサンクスに、この名前を載せます。空欄なら載せません / If we adopt your report, this name goes on the Special Thanks in the app's About screen and in this README. Leave it blank to stay unlisted
+      placeholder: ことば好き
