@@ -36,10 +36,10 @@ Licensed under CC BY-SA 4.0. Credit both JMdict (EDRDG) and this data, and share
 
 | ファイル | 内容 | 件数 |
 | --- | --- | --- |
-| `words.json` | 遊びで単語になる読みの一覧と、元にした JMdict の版 | 5,390語 |
-| `categories.json` | カテゴリの一覧（大分類・小分類）と、語ごとの小分類（1語に3つまで） | 1,571語・38小分類 |
-| `spellings.json` | 語ごとの表記（漢字・カタカナ。札に出す順）と、カテゴリごとに先に出す表記 | 5,366語 |
-| `familiarity.json` | 語ごとの身近さの段（1 が最も身近、3 まで） | 5,390語 |
+| `words.json` | 遊びで単語になる読みの一覧と、元にした JMdict の版 | 5,424語 |
+| `categories.json` | カテゴリの一覧（大分類・小分類）と、語ごとの小分類（1語に3つまで） | 1,584語・38小分類 |
+| `spellings.json` | 語ごとの表記（漢字・カタカナ。札に出す順）と、カテゴリごとに先に出す表記 | 5,400語 |
+| `familiarity.json` | 語ごとの身近さの段（1 が最も身近、3 まで） | 5,424語 |
 | `puzzles.json` | 並べ替えパズルの問題集。元の5語と、身近な語でできた答え（先頭は5語がすべて同じ小分類になる答え） | 100問 |
 
 ### words.json
@@ -101,10 +101,12 @@ You can look up a word and its categories on the [Kotoba-jan dictionary search](
 People whose word reports we adopted, most adopted first. Thank you! Once your report is adopted, you appear here and in the game's About screen,
 under the name you gave in "Name for Special Thanks" (or your GitHub name if blank).
 
-- 4cntsrpn59-netizen（4件 / 4 adopted）
-- ytg95tpy5h-svg（3件 / 3 adopted）
+- galaxy-DN（24件 / 24 adopted）
+- 4cntsrpn59-netizen（9件 / 9 adopted）
+- よふけのすみれ（5件 / 5 adopted）
 - motog850-prog（1件 / 1 adopted）
 - s2ychdbpvm-afk（1件 / 1 adopted）
+- ワダツミ（1件 / 1 adopted）
 
 ## 更新 / Updates
 
