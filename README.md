@@ -36,10 +36,10 @@ Licensed under CC BY-SA 4.0. Credit both JMdict (EDRDG) and this data, and share
 
 | ファイル | 内容 | 件数 |
 | --- | --- | --- |
-| `words.json` | 遊びで単語になる読みの一覧と、元にした JMdict の版 | 5,460語 |
-| `categories.json` | カテゴリの一覧（大分類・小分類）と、語ごとの小分類（1語に3つまで） | 1,593語・38小分類 |
-| `spellings.json` | 語ごとの表記（漢字・カタカナ。札に出す順）と、カテゴリごとに先に出す表記 | 5,436語 |
-| `familiarity.json` | 語ごとの身近さの段（1 が最も身近、3 まで） | 5,460語 |
+| `words.json` | 遊びで単語になる読みの一覧と、元にした JMdict の版 | 5,542語 |
+| `categories.json` | カテゴリの一覧（大分類・小分類）と、語ごとの小分類（1語に3つまで） | 1,623語・38小分類 |
+| `spellings.json` | 語ごとの表記（漢字・カタカナ。札に出す順）と、カテゴリごとに先に出す表記 | 5,518語 |
+| `familiarity.json` | 語ごとの身近さの段（1 が最も身近、3 まで） | 5,542語 |
 | `puzzles.json` | 並べ替えパズルの問題集。元の5語と、身近な語でできた答え（先頭は5語がすべて同じ小分類になる答え） | 100問 |
 
 ### words.json
@@ -101,12 +101,20 @@ You can look up a word and its categories on the [Kotoba-jan dictionary search](
 People whose word reports we adopted, most adopted first. Thank you! Once your report is adopted, you appear here and in the game's About screen,
 under the name you gave in "Name for Special Thanks" (or your GitHub name if blank).
 
-- galaxy-DN（24件 / 24 adopted）
+- galaxy-DN（25件 / 25 adopted）
+- いそ の カツオ（11件 / 11 adopted）
 - 4cntsrpn59-netizen（9件 / 9 adopted）
-- よふけのすみれ（5件 / 5 adopted）
+- 萩 の 米（7件 / 7 adopted）
+- よふけのすみれ（6件 / 6 adopted）
+- 酒 の 平家（6件 / 6 adopted）
+- しろ の こねこ（4件 / 4 adopted）
+- 森 の 鴎（2件 / 2 adopted）
 - motog850-prog（1件 / 1 adopted）
 - s2ychdbpvm-afk（1件 / 1 adopted）
 - ワダツミ（1件 / 1 adopted）
+- ハッピ の 福（1件 / 1 adopted）
+- おちゃ の うた（1件 / 1 adopted）
+- 海 の 青（1件 / 1 adopted）
 
 ## 更新 / Updates
 
