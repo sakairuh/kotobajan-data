@@ -16,7 +16,7 @@ with the Group's [licence](https://www.edrdg.org/edrdg/licence.html).
 
 ## 加えた変更 / Changes
 
-- 名詞（普通名詞・動作を表す名詞・時を表す名詞）のうち、ひらがな2〜3文字の読みだけを取り出した。俗語・方言・古語・固有名詞などの語義は除いた
+- 名詞（普通名詞・動作を表す名詞・時を表す名詞）のうち、ひらがな2〜3文字の読みだけを取り出した。俗語・方言・古語・固有名詞などの語義は除いた（身近な はまち・げそ だけは例外）
 - よく使われる語を基本に、遊びに使う語を選んだ（固有名詞・不適切な語・数詞は除いた）
 - 語にカテゴリ（38の小分類）を付けた
 - 表記を並べる順と、語の身近さの段を加えた
@@ -36,10 +36,10 @@ Licensed under CC BY-SA 4.0. Credit both JMdict (EDRDG) and this data, and share
 
 | ファイル | 内容 | 件数 |
 | --- | --- | --- |
-| `words.json` | 遊びで単語になる読みの一覧と、元にした JMdict の版 | 5,751語 |
-| `categories.json` | カテゴリの一覧（大分類・小分類）と、語ごとの小分類（1語に3つまで） | 1,685語・38小分類 |
-| `spellings.json` | 語ごとの表記（漢字・カタカナ。札に出す順）と、カテゴリごとに先に出す表記 | 5,726語 |
-| `familiarity.json` | 語ごとの身近さの段（1 が最も身近、3 まで） | 5,751語 |
+| `words.json` | 遊びで単語になる読みの一覧と、元にした JMdict の版 | 5,753語 |
+| `categories.json` | カテゴリの一覧（大分類・小分類）と、語ごとの小分類（1語に3つまで） | 1,687語・38小分類 |
+| `spellings.json` | 語ごとの表記（漢字・カタカナ。札に出す順）と、カテゴリごとに先に出す表記 | 5,728語 |
+| `familiarity.json` | 語ごとの身近さの段（1 が最も身近、3 まで） | 5,753語 |
 | `puzzles.json` | 並べ替えパズルの問題集。元の5語と、身近な語でできた答え（先頭は5語がすべて同じ小分類になる答え） | 100問 |
 
 ### words.json
@@ -106,8 +106,8 @@ under the name you gave in "Name for Special Thanks" (or your GitHub name if bla
 - 酒 の 平家（25件 / 25 adopted）
 - 今夜 の 宿（25件 / 25 adopted）
 - 獅子 の スーツ（19件 / 19 adopted）
-- おちゃ の うた（15件 / 15 adopted）
-- 森 の 鴎（14件 / 14 adopted）
+- おちゃ の うた（16件 / 16 adopted）
+- 森 の 鴎（15件 / 15 adopted）
 - いそ の カツオ（12件 / 12 adopted）
 - 4cntsrpn59-netizen（9件 / 9 adopted）
 - しろ の こねこ（9件 / 9 adopted）
@@ -130,6 +130,7 @@ under the name you gave in "Name for Special Thanks" (or your GitHub name if bla
 - おうち の みりん（3件 / 3 adopted）
 - いちご の ベリー（2件 / 2 adopted）
 - みどり の アロハ（2件 / 2 adopted）
+- 猿 の 竿（2件 / 2 adopted）
 - かき の ダーツ（2件 / 2 adopted）
 - みずべ の ひらや（2件 / 2 adopted）
 - つぼ の たな（2件 / 2 adopted）
@@ -152,7 +153,6 @@ under the name you gave in "Name for Special Thanks" (or your GitHub name if bla
 - こんや の おがわ（1件 / 1 adopted）
 - ひよこ の さぶれ（1件 / 1 adopted）
 - 鮎 の 喜劇（1件 / 1 adopted）
-- 猿 の 竿（1件 / 1 adopted）
 - あした の なすび（1件 / 1 adopted）
 - ゆず の ぱんち（1件 / 1 adopted）
 - すもも の なっぱ（1件 / 1 adopted）
