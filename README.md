@@ -36,10 +36,10 @@ Licensed under CC BY-SA 4.0. Credit both JMdict (EDRDG) and this data, and share
 
 | ファイル | 内容 | 件数 |
 | --- | --- | --- |
-| `words.json` | 遊びで単語になる読みの一覧と、元にした JMdict の版 | 5,637語 |
-| `categories.json` | カテゴリの一覧（大分類・小分類）と、語ごとの小分類（1語に3つまで） | 1,649語・38小分類 |
-| `spellings.json` | 語ごとの表記（漢字・カタカナ。札に出す順）と、カテゴリごとに先に出す表記 | 5,613語 |
-| `familiarity.json` | 語ごとの身近さの段（1 が最も身近、3 まで） | 5,637語 |
+| `words.json` | 遊びで単語になる読みの一覧と、元にした JMdict の版 | 5,751語 |
+| `categories.json` | カテゴリの一覧（大分類・小分類）と、語ごとの小分類（1語に3つまで） | 1,685語・38小分類 |
+| `spellings.json` | 語ごとの表記（漢字・カタカナ。札に出す順）と、カテゴリごとに先に出す表記 | 5,726語 |
+| `familiarity.json` | 語ごとの身近さの段（1 が最も身近、3 まで） | 5,751語 |
 | `puzzles.json` | 並べ替えパズルの問題集。元の5語と、身近な語でできた答え（先頭は5語がすべて同じ小分類になる答え） | 100問 |
 
 ### words.json
@@ -101,30 +101,42 @@ You can look up a word and its categories on the [Kotoba-jan dictionary search](
 People whose word reports we adopted, most adopted first. Thank you! Once your report is adopted, you appear here and in the game's About screen,
 under the name you gave in "Name for Special Thanks" (or your GitHub name if blank).
 
-- ハッピ の 福（79件 / 79 adopted）
+- ハッピ の 福（91件 / 91 adopted）
 - galaxy-DN（25件 / 25 adopted）
-- 酒 の 平家（19件 / 19 adopted）
-- 獅子 の スーツ（14件 / 14 adopted）
+- 酒 の 平家（25件 / 25 adopted）
+- 今夜 の 宿（25件 / 25 adopted）
+- 獅子 の スーツ（19件 / 19 adopted）
+- おちゃ の うた（15件 / 15 adopted）
+- 森 の 鴎（14件 / 14 adopted）
 - いそ の カツオ（12件 / 12 adopted）
-- おちゃ の うた（11件 / 11 adopted）
-- 今夜 の 宿（11件 / 11 adopted）
-- 森 の 鴎（10件 / 10 adopted）
 - 4cntsrpn59-netizen（9件 / 9 adopted）
 - しろ の こねこ（9件 / 9 adopted）
+- あお の にじ（9件 / 9 adopted）
 - ごりら の らっぱ（8件 / 8 adopted）
 - でんわ の らいち（8件 / 8 adopted）
 - 萩 の 米（7件 / 7 adopted）
+- さくら の コヤギ（7件 / 7 adopted）
+- ミート の ボール（7件 / 7 adopted）
+- そばや の 小エビ（7件 / 7 adopted）
 - よふけのすみれ（6件 / 6 adopted）
+- パンダ の 寝床（6件 / 6 adopted）
 - 煮豆 の いわや（4件 / 4 adopted）
 - モナカ の さとう（4件 / 4 adopted）
 - けむし の いわや（3件 / 3 adopted）
 - あお の すみれ（3件 / 3 adopted）
 - ざいす の ふろ（3件 / 3 adopted）
-- さくら の コヤギ（2件 / 2 adopted）
+- はる の うさぎ（3件 / 3 adopted）
+- はち の さお（3件 / 3 adopted）
+- おうち の みりん（3件 / 3 adopted）
 - いちご の ベリー（2件 / 2 adopted）
-- ミート の ボール（2件 / 2 adopted）
 - みどり の アロハ（2件 / 2 adopted）
-- そばや の 小エビ（2件 / 2 adopted）
+- かき の ダーツ（2件 / 2 adopted）
+- みずべ の ひらや（2件 / 2 adopted）
+- つぼ の たな（2件 / 2 adopted）
+- おうし の しま（2件 / 2 adopted）
+- りぼん の せぴあ（2件 / 2 adopted）
+- うさぎ の やもり（2件 / 2 adopted）
+- よあけ の がり（2件 / 2 adopted）
 - motog850-prog（1件 / 1 adopted）
 - s2ychdbpvm-afk（1件 / 1 adopted）
 - ワダツミ（1件 / 1 adopted）
@@ -136,6 +148,19 @@ under the name you gave in "Name for Special Thanks" (or your GitHub name if bla
 - のいぬ の すまい（1件 / 1 adopted）
 - がらす の あんず（1件 / 1 adopted）
 - れいわ の すもう（1件 / 1 adopted）
+- チキン の やま（1件 / 1 adopted）
+- こんや の おがわ（1件 / 1 adopted）
+- ひよこ の さぶれ（1件 / 1 adopted）
+- 鮎 の 喜劇（1件 / 1 adopted）
+- 猿 の 竿（1件 / 1 adopted）
+- あした の なすび（1件 / 1 adopted）
+- ゆず の ぱんち（1件 / 1 adopted）
+- すもも の なっぱ（1件 / 1 adopted）
+- かも の はし（1件 / 1 adopted）
+- きいろ の ひばり（1件 / 1 adopted）
+- きなこ の べすと（1件 / 1 adopted）
+- たで の そると（1件 / 1 adopted）
+- お玉 の タマ（1件 / 1 adopted）
 
 ## 更新 / Updates
 
